@@ -1,0 +1,76 @@
+h1 {color:red;
+    text-align: center;
+}
+
+body{
+    text-align: center;
+}
+
+.promo{
+    color: rgb(61, 49, 45);
+}
+
+#mensaje {
+    color:rgb(9, 9, 15);
+}
+
+h2{
+    color:blue;
+   
+}
+
+label{
+    color:goldenrod;
+    width:400px;
+    height: 400 px;
+
+}
+
+.a:hover{
+    color:midnightblue;
+       cursor:pointer;
+    
+    
+}
+
+.button:active{
+     background-color: gray;
+             border-radius:200px;
+      
+
+
+}
+
+h2:active{
+    transform: scale(1.2);
+}
+div{
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+}
+
+.imagen{
+width: 20%;
+    height: 400 px;
+     border-radius:50px;
+     text-align: center;
+ 
+}
+
+#interruptor{
+    display:none;
+}
+
+
+
+.palabra-destino{
+    color:black;
+    transition:color 0.4s ease /*para una transición suave*/
+}
+
+#interruptor:checked ~ .palabra-destino {
+  color: hotpink; 
+}
+
